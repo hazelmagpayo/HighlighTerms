@@ -124,8 +124,7 @@ class AppBridge(QObject):
                 f"text='{text}', polygons={len(polygons)}"
             )
 
-            # Return the database ID as well as the geometry so QML can
-            # remove this exact highlight later without affecting other marks.
+            # QML returns the database ID as well as the geometry
             return json.dumps({"id": highlight_id, "polygons": polygons})
 
         except Exception as exc:
