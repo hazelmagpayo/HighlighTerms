@@ -133,10 +133,6 @@ class AppBridge(QObject):
             return ""
 
 
- 
-
-
-
     @Slot(str, int, result=bool)
     def removeHighlight(self, document_url, highlight_id):
         """Remove one highlight belonging to the currently opened PDF."""
@@ -158,7 +154,7 @@ class AppBridge(QObject):
             print(f"Could not remove highlight {highlight_id}: {exc}")
             return False
 
-
+    
     @Slot(str)
     def lookupWord(self, word):
         # Keep the selected spelling for display, but use lowercase for the
@@ -201,13 +197,6 @@ class AppBridge(QObject):
             lambda r=reply, w=lookup_word, rid=request_id:
                 self._dictionary_finished(r, w, rid)
         )
-
-
-
- 
-    
-    
-
 
 
     def _dictionary_finished(self, reply, word, request_id):
@@ -344,8 +333,6 @@ class AppBridge(QObject):
 
         finally:
             reply.deleteLater()
-
-
 
 
     @Slot(str, str, result=bool)
