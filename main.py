@@ -125,7 +125,7 @@ class AppBridge(QObject):
             )
 
             # Return the database ID as well as the geometry so QML can
-            # remove this exact highlight later without touching other marks.
+            # remove this exact highlight later without affecting other marks.
             return json.dumps({"id": highlight_id, "polygons": polygons})
 
         except Exception as exc:
@@ -158,7 +158,7 @@ class AppBridge(QObject):
     @Slot(str)
     def lookupWord(self, word):
         # Keep the selected spelling for display, but use lowercase for the
-        # API request. The API returned empty entries for ALL-CAPS paths.
+        # API request. The API previously returned empty entries for ALL-CAPS paths.
         display_word = word.strip()
         lookup_word = display_word.lower()
 
@@ -371,7 +371,7 @@ class AppBridge(QObject):
                     continue
 
                 # Existing saves contain a one-item list. Normalize that to
-                # one dictionary while remaining compatible with dict saves.
+                # one dictionary while remaining compatible with vocabulary saves.
                 if isinstance(parsed_entry, list):
                     entry = parsed_entry[0] if parsed_entry else {}
                 elif isinstance(parsed_entry, dict):
