@@ -134,7 +134,7 @@ HighlighTerms creates and manages its SQLite database locally using Qt's applica
 
 Highlights are stored in the application's database rather than being written into the original PDF file. The PDF document itself is not a substitute for the application's saved highlight data.
 
-The application does not provide a complete backup or recovery service. **Keep separate backups of your original PDF documents and your HighlighTerms application data.** Do not rely on this application as your only copy of important documents or saved vocabulary/highlights. The database may be lost if the application's local data is deleted, the computer fails, or the storage device is damaged.
+The application does not provide a complete backup or recovery service. **Keep separate backups of your original PDF documents and your HighlighTerms application data.** Do not rely on this application as your only copy of important documents or saved vocabulary/highlights.
 
 ## Important Notes and Disclaimer
 
