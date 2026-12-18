@@ -5,8 +5,12 @@ A Python-based PDF reader built with PySide6 and Qt PDF, featuring text highligh
 
 **HighlighTerms** is a desktop PDF reader designed to enable uninterrupted reading experience by making it convenient for readers to instantly lookup unfamiliar words just by highlighting text. Highlighted words pop up a dictionary note and gives readers the option to save words and access that saved vocabulary list within the application itself.
 
-Select a word or term directly within a PDF to activate a dictionary popup containing its definitions, parts of speech, and usage examples. Save unfamiliar or useful words to a personal vocabulary collection, revisit their definitions, and retain your PDF highlights between sessions.
+## Application Preview
+<p align="center">
+<img src="preview/HighlighTerms_Usage.gif" width="800">
+</p>
 
+Select a word or term directly within a PDF to activate a dictionary popup containing its definitions, parts of speech, and usage examples. Save unfamiliar or useful words to a personal vocabulary collection, revisit their definitions, and retain your PDF highlights between sessions.
 
 ## Features
 
